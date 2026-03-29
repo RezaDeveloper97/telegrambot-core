@@ -54,6 +54,14 @@ func (h *HandleMessage) Execute(ctx context.Context, input MessageInput) error {
 	}
 
 	session.SetState(newState)
+
+	// When language is chosen, update the session language
+	if event == "lang_chosen" {
+		if langVO, err := valueobject.NewLanguage(resolveLangCode(input.Text)); err == nil {
+			session.SetLang(langVO)
+		}
+	}
+
 	if err := h.sessions.Save(ctx, session); err != nil {
 		return err
 	}
@@ -91,5 +99,19 @@ func resolveEvent(text string, _ fsm.State) string {
 		return "lang_chosen"
 	default:
 		return text
+	}
+}
+
+func resolveLangCode(text string) string {
+	text = strings.TrimSpace(strings.ToLower(text))
+	switch text {
+	case "english", "en":
+		return "en"
+	case "فارسی", "fa":
+		return "fa"
+	case "العربية", "ar":
+		return "ar"
+	default:
+		return "en"
 	}
 }

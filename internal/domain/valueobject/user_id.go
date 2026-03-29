@@ -1,6 +1,9 @@
 package valueobject
 
-import "errors"
+import (
+	"errors"
+	"strconv"
+)
 
 type UserID struct {
 	value int64
@@ -14,4 +17,4 @@ func NewUserID(id int64) (UserID, error) {
 }
 
 func (u UserID) Value() int64  { return u.value }
-func (u UserID) String() string { return "" }
+func (u UserID) String() string { return strconv.FormatInt(u.value, 10) }
