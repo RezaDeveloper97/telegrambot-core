@@ -1,0 +1,9 @@
+{
+  "welcome": "Welcome, {name}!",
+  "choose_language": "Please choose your language:",
+  "main_menu": "Main Menu",
+  "btn_help": "Help",
+  "btn_settings": "Settings",
+  "unknown_command": "I didn't understand that. Type /help",
+  "lang_changed": "Language changed successfully."
+}

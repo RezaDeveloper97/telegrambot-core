@@ -1,0 +1,9 @@
+{
+  "welcome": "مرحبا، {name}!",
+  "choose_language": "يرجى اختيار لغتك:",
+  "main_menu": "القائمة الرئيسية",
+  "btn_help": "مساعدة",
+  "btn_settings": "الإعدادات",
+  "unknown_command": "لم أفهم ذلك. اكتب /help",
+  "lang_changed": "تم تغيير اللغة بنجاح."
+}

@@ -1,0 +1,9 @@
+{
+  "welcome": "خوش آمدی، {name}!",
+  "choose_language": "لطفا زبان خود را انتخاب کنید:",
+  "main_menu": "منوی اصلی",
+  "btn_help": "راهنما",
+  "btn_settings": "تنظیمات",
+  "unknown_command": "متوجه نشدم. /help تایپ کن",
+  "lang_changed": "زبان با موفقیت تغییر کرد."
+}
